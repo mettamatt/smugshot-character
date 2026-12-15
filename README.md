@@ -37,7 +37,7 @@ for await (const event of ada.follow(stream)) {
 }
 ```
 
-The same text in `seed` is always the same person. Letting a cast react to each other, a feeling from the agent, a real voice,
+The same text in `seed` is the same person within a version, and a short code in `character` is the same person in every version. Letting a cast react to each other, a feeling from the agent, a real voice,
 and starting from a photo are all in [the documentation](character/README.md), which is also on [the website](https://getsmugshot.com/docs/).
 
 ## This repository

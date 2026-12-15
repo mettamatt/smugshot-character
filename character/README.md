@@ -28,8 +28,8 @@ Without a bundler, serve `node_modules/smugshot-character/dist/index.js` and loa
 <smugshot-character id="theo" seed="theo" size="96" aria-label="Theo"></smugshot-character>
 ```
 
-`seed` is any text, and the same text is always the same person. For someone made on [the website](https://getsmugshot.com),
-use `character` with the short code from Copy code instead. Set `aria-label` to the name you show, or screen readers say "Character".
+`seed` is any text, and the same text is the same person within a version. For someone made on [the website](https://getsmugshot.com),
+use `character` with the short code from Copy code instead, which is the same person in every version. Set `aria-label` to the name you show, or screen readers say "Character".
 
 ### 3. Hand it the stream
 
