@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <path fill="var(--clothes, #5199E4)" d="M92.5 198.65C78.74 202.45 64.02 208.35 54.8 216.6C42.6 227.9 34.4 245.6 32.2 264L31.2 280H232.8L231.8 264C229.6 245.6 221.4 227.9 209.2 216.6C199.98 208.35 185.26 202.45 171.5 198.65C169.5 210.65 141 228 132 238C123 228 94.5 210.65 92.5 198.65Z"/>
+ <path fill="var(--clothesDark, #4178B6)" data-line="none" d="M171.5 198.65C169.5 210.65 141 228 132 238C123 228 94.5 210.65 92.5 198.65C96.5 211.65 122 225 132 233C142 225 167.5 211.65 171.5 198.65Z"/>
+ <path stroke="var(--clothesDark, #4178B6)" stroke-opacity=".8" stroke-width="1.8" stroke-linecap="round" d="M57.5 214.5C63 232 66 256 66.5 280M206.5 214.5C201 232 198 256 197.5 280"/>
+ <path stroke="var(--clothesLight, #85B7EC)" stroke-opacity=".9" stroke-width="1.8" stroke-linecap="round" d="M87.1 203.83C77.16 206.98 67.21 211.23 59.6 216.66M176.9 203.83C186.84 206.98 196.79 211.23 204.4 216.66"/>
+</svg>

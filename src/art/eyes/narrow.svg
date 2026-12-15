@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <clipPath id="i-eyel">
+ <path d="M120.1 114.9C114.66 108.27 101.95 108.01 95.9 113.17C101.34 117.31 114.05 117.72 120.1 114.9Z"/>
+ </clipPath>
+ <path d="M120.1 112.02C114.66 105.39 101.95 105.13 95.9 110.29" stroke="var(--skinLine, #8E533A)" stroke-width="1.3" stroke-linecap="round" stroke-opacity=".25"/>
+ <g clip-path="url(#i-eyel)">
+ <path fill="#f9f1e9" d="M120.1 114.9C114.66 108.27 101.95 108.01 95.9 113.17C101.34 117.31 114.05 117.72 120.1 114.9Z"/>
+ <circle cx="108" cy="113.24" r="6" fill="var(--eyes, #4A2F22)"/>
+ <circle cx="108" cy="113.24" r="3.1" fill="#17100e"/>
+ <circle cx="105.91" cy="111.73" r="1.7" fill="#fff"/>
+ <path d="M120.1 114.9C114.66 108.27 101.95 108.01 95.9 113.17" stroke="#2a1410" stroke-opacity=".28" stroke-width="4"/>
+ </g>
+ <path d="M120.1 114.9C114.66 108.27 101.95 108.01 95.9 113.17" stroke="var(--lash, #2A2140)" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+ <clipPath id="i-eyer">
+ <path d="M143.9 114.9C149.34 108.27 162.05 108.01 168.1 113.17C162.66 117.31 149.95 117.72 143.9 114.9Z"/>
+ </clipPath>
+ <path d="M143.9 112.02C149.34 105.39 162.05 105.13 168.1 110.29" stroke="var(--skinLine, #8E533A)" stroke-width="1.3" stroke-linecap="round" stroke-opacity=".25"/>
+ <g clip-path="url(#i-eyer)">
+ <path fill="#f9f1e9" d="M143.9 114.9C149.34 108.27 162.05 108.01 168.1 113.17C162.66 117.31 149.95 117.72 143.9 114.9Z"/>
+ <circle cx="156" cy="113.24" r="6" fill="var(--eyes, #4A2F22)"/>
+ <circle cx="156" cy="113.24" r="3.1" fill="#17100e"/>
+ <circle cx="153.91" cy="111.73" r="1.7" fill="#fff"/>
+ <path d="M143.9 114.9C149.34 108.27 162.05 108.01 168.1 113.17" stroke="#2a1410" stroke-opacity=".28" stroke-width="4"/>
+ </g>
+ <path d="M143.9 114.9C149.34 108.27 162.05 108.01 168.1 113.17" stroke="var(--lash, #2A2140)" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

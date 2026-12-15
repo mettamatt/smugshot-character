@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <path fill="var(--print, #fff)" d="M111 244C101 235 116 222 123 233Q132 230 141 233C149 222 163 235 153 244C163 265 145 270 132 270C119 270 101 265 111 244Z"/>
+ <path fill="var(--clothes, #5199E4)" d="M114 240Q110 233 119 235ZM150 240Q154 233 145 235Z"/>
+ <path stroke="var(--clothes, #5199E4)" stroke-width="3.5" stroke-linecap="round" d="M117 245L125 248M147 245L139 248"/>
+ <ellipse fill="var(--clothes, #5199E4)" cx="132" cy="259" rx="12" ry="8.5"/>
+ <path fill="var(--print, #fff)" d="M126 255Q132 252 138 255Q137 260 132 260Q127 260 126 255Z"/>
+ <path stroke="var(--print, #fff)" stroke-width="2.3" stroke-linecap="round" d="M132 259V261M126 264Q132 259 138 264"/>
+</svg>

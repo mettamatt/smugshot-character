@@ -1,0 +1,20 @@
+{
+  "name": "smugshot-character-source",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node character/pack.mjs",
+    "check": "tsc -p character",
+    "test": "vitest run",
+    "sheets": "vite build --ssr api/make-sheets.ts --outDir node_modules/.tmp/sheets --emptyOutDir --logLevel warn && node node_modules/.tmp/sheets/make-sheets.js"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@types/node": "^26.6.6",
+    "happy-dom": "^21.0.4",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <defs>
+ <path id="shape" d="M76 92A56 56 0 0 1 188 92C188 106 184.5 114 184.5 126C184.5 136 183.52 146.43 173 168C166.86 180.58 151 196 132 196C113 196 97.14 180.58 91 168C80.48 146.43 79.5 136 79.5 126C79.5 114 76 106 76 92Z"/>
+ <clipPath id="inside">
+ <use href="#shape"/>
+ </clipPath>
+ </defs>
+ <use href="#shape" fill="var(--skin, #EDB98A)"/>
+ <g clip-path="url(#inside)" fill="var(--skinShade, #CE8F66)">
+ <path fill-opacity=".6" d="M60 20H210V214H60ZM76 92A56 56 0 0 1 188 92C188 106 184.5 114 184.5 126C184.5 136 183.52 146.43 173 168C166.86 180.58 151 196 132 196C113 196 97.14 180.58 91 168C80.48 146.43 79.5 136 79.5 126C79.5 114 76 106 76 92Z" transform="translate(-9 -5)"/>
+ <g fill-opacity=".1">
+ <ellipse cx="108" cy="108" rx="15" ry="8"/>
+ <ellipse cx="156" cy="108" rx="15" ry="8"/>
+ </g>
+ </g>
+</svg>

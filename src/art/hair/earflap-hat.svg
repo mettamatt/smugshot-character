@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <defs>
+  <clipPath id="cap">
+   <path id="shape" d="M132 22C92 22 64 48 62 92L60 142C60 154 66 160 72 160C78 160 82 154 82 144V118C82 94 100 80 132 80C164 80 182 94 182 118V144C182 154 186 160 192 160C198 160 204 154 204 142L202 92C200 48 172 22 132 22Z"/>
+  </clipPath>
+ </defs>
+ <!--head-->
+ <!--beard-->
+ <!--glasses-->
+ <path stroke="var(--hatLight, #F4F4F4)" stroke-width="3" stroke-linecap="round" d="M72 158V198M192 158V192"/>
+ <circle cx="72" cy="203" r="8.5" fill="var(--hatLight, #F4F4F4)"/>
+ <circle cx="192" cy="197" r="8.5" fill="var(--hatLight, #F4F4F4)"/>
+ <circle cx="132" cy="20" r="16" fill="var(--hatLight, #F4F4F4)"/>
+ <use href="#shape" fill="var(--hat, #25557C)"/>
+ <g clip-path="url(#cap)">
+  <path fill="var(--hatDark, #1E4466)" d="M56 40Q132 28 208 40V68Q132 54 56 68Z"/>
+  <path stroke="#fff" stroke-opacity=".6" stroke-width="3.5" stroke-linejoin="round" d="M60 60 72 46 84 57 96 43 108 54 120 41 132 53 144 41 156 54 168 43 180 57 192 46 204 60"/>
+  <path stroke="var(--hatDark, #1E4466)" stroke-width="7" d="M82 150V118C82 94 100 80 132 80C164 80 182 94 182 118V150"/>
+ </g>
+</svg>

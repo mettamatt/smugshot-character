@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <g stroke-linecap="round">
+  <path stroke="var(--ink, #2A2140)" stroke-width="5.4" d="M67.2 132.4C60.8 138 62.3 151 68.3 151C75.8 151 76 134 72.6 129.5"/>
+  <path stroke="var(--metal, #e0ac3f)" stroke-width="3.5" d="M67.2 132.4C60.8 138 62.3 151 68.3 151C75.8 151 76 134 72.6 129.5"/>
+  <path stroke="var(--metalLight, #ffdb70)" stroke-width=".9" d="M73.6 133Q74.4 136 74 140"/>
+  <g transform="translate(264 0) scale(-1 1)">
+   <path stroke="var(--ink, #2A2140)" stroke-width="5.4" d="M67.2 132.4C60.8 138 62.3 151 68.3 151C75.8 151 76 134 72.6 129.5"/>
+   <path stroke="var(--metal, #e0ac3f)" stroke-width="3.5" d="M67.2 132.4C60.8 138 62.3 151 68.3 151C75.8 151 76 134 72.6 129.5"/>
+   <path stroke="var(--metalLight, #ffdb70)" stroke-width=".9" d="M73.6 133Q74.4 136 74 140"/>
+  </g>
+ </g>
+</svg>

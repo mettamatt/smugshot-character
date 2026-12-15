@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <path fill="var(--print, #fff)" d="M112 231Q110 225 117 225C134 225 153 235 159 245Q162 250 156 252L153 252Q136 234 112 233Z"/>
+ <path fill="var(--print, #fff)" d="M114 236Q134 238 150 253L143 255V260Q143 265 139 264Q137 263 137 260V257L130 259V268C130 274 123 274 123 269V262L115 265Q108 268 109 262Z"/>
+ <g fill="var(--clothes, #5199E4)">
+  <circle cx="122" cy="245" r="4.3"/>
+  <circle cx="136" cy="251" r="3.8"/>
+  <circle cx="117" cy="256" r="3.2"/>
+ </g>
+ <path stroke="var(--clothes, #5199E4)" stroke-width="2.4" stroke-linecap="round" d="M126 253L124 255M130 232L134 233M145 239L147 241"/>
+</svg>

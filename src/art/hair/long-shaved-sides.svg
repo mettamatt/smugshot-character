@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <defs>
+  <radialGradient id="edge" cx="132" cy="92" r="56.2" gradientUnits="userSpaceOnUse">
+   <stop offset=".695" stop-color="var(--fadeDeep, #4A312C)" stop-opacity="0"/>
+   <stop offset=".89" stop-color="var(--fadeDeep, #4A312C)" stop-opacity=".93"/>
+  </radialGradient>
+  <linearGradient id="down" x1="0" x2="0" y1="75" y2="119" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#fff"/>
+   <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <mask id="fade" width="264" height="280" x="0" y="0" maskUnits="userSpaceOnUse">
+   <path fill="url(#down)" d="M0 0H264V118H0Z"/>
+  </mask>
+ </defs>
+ <path fill="var(--hair, #4A312C)" d="M150 30L178 34C190 46 199 62 203 84C206 106 204 124 207 146C209 158 210 164 211 172C214 192 214 206 210 216H140V130Z"/>
+ <path fill="var(--hairDark, #35221F)" d="M140 130H186C184 156 178 180 176 214H140Z"/>
+ <path stroke="var(--hairDark, #35221F)" stroke-opacity="0.8" stroke-width="1.8" stroke-linecap="round" d="M194 72C199 86 200 104 201 126"/>
+ <!--head-->
+ <!--beard-->
+ <g fill="url(#edge)" mask="url(#fade)">
+  <path d="M78 118L75.8 92A56.2 56.2 0 0 1 90.1 54.5L112 58C99 68 94 79 93 92C89 104 85 112 82 118Z"/>
+  <path d="M186 118L188.2 92A56.2 56.2 0 0 0 173.9 54.5L152 58C165 68 170 79 171 92C175 104 179 112 182 118Z"/>
+ </g>
+ <path fill="var(--hair, #4A312C)" d="M204 116C203 146 211 164 213 188C215 210 209 228 194 246C194 240 193 236 191 232C188 237 183 241 176 243C180 233 180 222 178 210C176 192 177 176 183 158C184 150 186 144 189 138C196 135 199 130 204 116Z"/>
+ <path fill="var(--hair, #4A312C)" d="M90 61C84 50 89 34 106 25C128 13 160 16 178 34C190 46 199 62 203 84C197 78 191 74 184 71C170 65 152 63 132 65C116 67 102 68 92 65C90 64 90 62 90 61Z"/>
+ <path stroke="var(--hairDark, #35221F)" stroke-opacity="0.8" stroke-width="1.8" stroke-linecap="round" d="M99 59C102 46 116 37 133 36C156 35 178 46 190 68M116 57C124 49 138 46 150 47C162 49 172 55 180 62M95 50C100 36 116 27 135 27C154 27 172 35 184 50"/>
+ <path stroke="var(--hairLight, #6E5A56)" stroke-opacity="0.9" stroke-width="1.8" stroke-linecap="round" d="M112 30C128 22 148 23 162 30"/>
+ <path stroke="var(--hairDark, #35221F)" stroke-opacity="0.8" stroke-width="1.8" stroke-linecap="round" d="M202 150C206 170 208 192 203 218M195 150C200 176 198 204 192 230M188 156C189 180 188 208 184 232"/>
+ <path stroke="var(--hairLight, #6E5A56)" stroke-opacity="0.9" stroke-width="1.8" stroke-linecap="round" d="M206 172C210 188 209 202 206 212"/>
+ <!--glasses-->
+</svg>

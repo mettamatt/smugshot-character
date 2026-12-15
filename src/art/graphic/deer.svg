@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <g stroke="var(--print, #fff)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M125 246L113 236L109 227M118 240L107 238L101 232M122 243L121 231M139 246L151 236L155 227M146 240L157 238L163 232M142 243L143 231"/>
+ </g>
+ <path fill="var(--print, #fff)" d="M132 241L143 245L159 243Q155 252 144 253L138 269L132 272L126 269L120 253Q109 252 105 243L121 245Z"/>
+ <path fill="var(--clothes, #5199E4)" d="M122 249L129 252L129 257ZM142 249L135 252L135 257ZM128 264H136L132 269Z"/>
+</svg>

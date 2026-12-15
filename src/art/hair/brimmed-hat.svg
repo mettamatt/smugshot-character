@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <!--head-->
+ <!--beard-->
+ <path fill="var(--hair, #4A312C)" d="M74 78C73 87 75 104 79 113C80.6 105 81.6 97 83.4 78ZM190 78C191 87 189 104 185 113C183.4 105 182.4 97 180.6 78Z"/>
+ <path fill="#000" fill-opacity=".12" d="M76 82H188V91Q132 100 76 91Z"/>
+ <path fill="var(--hat, #25557C)" d="M31 64C43 50 78.9 45 132 45C185.1 45 221 50 233 64C224.4 80 185.1 88 132 88C78.9 88 39.6 80 31 64Z"/>
+ <path fill="var(--hatDark, #1E4466)" d="M31 64C39.6 80 78.9 88 132 88C185.1 88 224.4 80 233 64C221 77 181.6 83 132 83C82.4 83 43 77 31 64Z"/>
+ <path fill="var(--hat, #25557C)" d="M81 62C80 38 87 14 102 8C113 4 122 11 132 11C142 11 151 4 162 8C177 14 184 38 183 62C156 72 108 72 81 62Z"/>
+ <path fill="var(--hatDark, #1E4466)" d="M81.5 47C108 57 156 57 182.5 47Q183.2 54 183 62C156 72 108 72 81 62Q80.8 54 81.5 47Z"/>
+ <path stroke="var(--hatDark, #1E4466)" stroke-opacity=".8" stroke-width="1.8" stroke-linecap="round" d="M132 12C128 20 122 25 114 27M132 12C136 20 142 25 150 27"/>
+ <!--glasses-->
+</svg>

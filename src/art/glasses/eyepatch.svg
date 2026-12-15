@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <defs>
+  <clipPath id="head">
+   <path d="M76 92A56 56 0 0 1 188 92V136H76Z"/>
+  </clipPath>
+ </defs>
+ <g clip-path="url(#head)">
+  <path stroke="var(--ink, #2A2140)" stroke-width="7" d="M73 99L92 104M119 100Q138 67 174 35"/>
+  <path stroke="var(--patch, #28354B)" stroke-width="4" d="M73 99L92 104M119 100Q138 67 174 35"/>
+ </g>
+ <path fill="var(--patch, #28354B)" data-line="thin" d="M87 103Q88 99 94 98C103 96 114 94 121 96Q127 97 127 104C127 119 119 131 108 131C95 131 85 115 87 103Z"/>
+ <path fill="#000" fill-opacity=".18" d="M88 109C93 121 102 126 111 125Q120 124 126 111C124 122 117 131 108 131Q94 131 88 109Z"/>
+</svg>

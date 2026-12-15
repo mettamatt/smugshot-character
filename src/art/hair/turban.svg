@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <defs>
+  <path id="wrap" d="M75 110C64 108 57 92 58 76C60 38 92 9 132 9C171 9 204 35 206 74C207 91 199 108 190 110Q184 111 181 104C173 86 154 76 132 67C110 76 91 86 83 104Q80 111 75 110Z"/>
+  <clipPath id="inside"><use href="#wrap"/></clipPath>
+ </defs>
+ <!--head-->
+ <!--beard-->
+ <!--glasses-->
+ <use href="#wrap" fill="var(--hat, #25557C)"/>
+ <g clip-path="url(#inside)">
+  <path fill="var(--hatDark, #1E4466)" fill-opacity=".55" d="M197 27L207 37C194 59 162 62 135 73C113 82 93 93 87 111L77 110L80 80L146 48Z"/>
+  <path stroke="var(--ink, #2A2140)" stroke-width="2.6" stroke-linecap="round" d="M61 51Q92 14 165 38M61 45Q79 55 93 59M161 53Q194 65 209 94"/>
+  <path stroke="var(--hatDark, #1E4466)" stroke-width="1.8" stroke-linecap="round" d="M100 23Q131 13 162 25M82 45Q100 39 116 42M152 68Q182 78 193 98M182 54Q196 61 200 70"/>
+  <path fill="var(--hat, #25557C)" stroke="var(--ink, #2A2140)" stroke-width="2.6" stroke-linejoin="round" d="M54 97C68 36 154 52 183 15L201 32C190 52 162 55 132 67C110 76 91 86 83 104L78 119H54Z"/>
+  <path stroke="var(--hatDark, #1E4466)" stroke-width="1.9" stroke-linecap="round" d="M65 94C79 52 153 60 183 32M76 99C85 77 110 69 135 61"/>
+ </g>
+</svg>

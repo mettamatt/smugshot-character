@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <g fill="var(--freckle, #B07E58)">
+  <circle cx="93" cy="129" r="1.15"/>
+  <circle cx="99" cy="126.5" r="1.5"/>
+  <circle cx="104" cy="131" r="1.5"/>
+  <circle cx="97" cy="134" r="1.15"/>
+  <circle cx="109" cy="128.5" r="1.5"/>
+  <circle cx="90" cy="134.5" r="1.5"/>
+  <circle cx="103" cy="137" r="1.15"/>
+  <circle cx="110" cy="134" r="1.5"/>
+  <circle cx="126" cy="126" r="1.5"/>
+  <circle cx="132" cy="123.5" r="1.15"/>
+  <circle cx="137.5" cy="126.5" r="1.5"/>
+  <circle cx="171" cy="129.8" r="1.5"/>
+  <circle cx="165" cy="127.3" r="1.15"/>
+  <circle cx="160" cy="131.8" r="1.5"/>
+  <circle cx="167" cy="134.8" r="1.5"/>
+  <circle cx="155" cy="129.3" r="1.15"/>
+  <circle cx="174" cy="135.3" r="1.5"/>
+  <circle cx="161" cy="137.8" r="1.5"/>
+  <circle cx="154" cy="134.8" r="1.15"/>
+ </g>
+</svg>

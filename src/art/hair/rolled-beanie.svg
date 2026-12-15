@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <defs>
+  <path id="roll" d="M60 65Q60 59 66 57C96 45 168 45 198 57Q204 59 204 65L205 94Q205 102 198 99C162 81.4 102 81.4 66 99Q59 102 59 94Z"/>
+  <clipPath id="knit"><use href="#roll"/></clipPath>
+ </defs>
+ <!--head-->
+ <!--beard-->
+ <path fill="var(--hair, #4A312C)" d="M75 91Q72 105 79 116L85 91ZM189 91Q192 105 185 116L179 91Z"/>
+ <!--glasses-->
+ <path fill="var(--hatLight, #A8BBCB)" data-line="thin" d="M126 6Q132 0 138 6Q146 4 147 12Q155 15 150 22Q153 30 145 32Q142 39 135 36Q132 40 129 36Q122 39 119 32Q111 30 114 22Q109 15 117 12Q118 4 126 6Z"/>
+ <path stroke="var(--hat, #25557C)" stroke-width="2.4" stroke-linecap="round" stroke-opacity=".85" d="M121 13L124 10M131 8L132 12M140 10L143 13"/>
+ <path fill="var(--hat, #25557C)" d="M64 67C68 35 96 18 132 18C168 18 196 35 200 67Z"/>
+ <path fill="var(--hatDark, #1E4466)" fill-opacity=".7" d="M66 54C100 40 164 40 198 54L199 65H65Z"/>
+ <path stroke="var(--hatDark, #1E4466)" stroke-width="2" stroke-linecap="round" d="M86 46Q92 34 106 29M109 42Q111 34 117 28M147 28Q153 34 155 42M158 29Q172 34 178 46"/>
+ <use href="#roll" fill="var(--hat, #25557C)"/>
+ <use href="#roll" fill="var(--hatLight, #A8BBCB)" fill-opacity=".36"/>
+ <g clip-path="url(#knit)">
+  <path stroke="var(--hatDark, #1E4466)" stroke-opacity=".75" stroke-width="2.4" d="M69 53L65 105M78 52L75 103M87 49L84 101M96 48L94 99M105 46L103 97M114 45L113 95M123 44L122 94M132 44V94M141 44L142 94M150 44L151 95M159 45L161 96M168 46L170 98M177 47L180 99M186 49L189 101M195 51L199 104"/>
+  <path fill="var(--hatDark, #1E4466)" fill-opacity=".55" d="M55 94C92 73 172 73 209 94V108H55Z"/>
+  <path stroke="#fff" stroke-opacity=".25" stroke-width="3" d="M56 66C86 49 178 49 208 66"/>
+ </g>
+ <path fill="var(--hatDark, #1E4466)" data-line="thin" d="M79 67L96 64Q98 63.6 98 66L97 79Q97 81 95 81.5L78 85Q76 85.4 76 83L77 69Q77 67.4 79 67Z"/>
+ <path stroke="#fff" stroke-opacity=".9" stroke-width="2.5" stroke-linecap="round" d="M82 78L86 72M88 77L92 71"/>
+</svg>

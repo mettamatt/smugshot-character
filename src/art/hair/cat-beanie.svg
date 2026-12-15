@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <defs>
+  <path id="cuff" d="M60 68Q60 60 78 55C111 44 179 41 202 57Q206 59 206 66L204 91Q203 101 196 98C157 78 99 81 68 104Q62 107 61 98Z"/>
+  <clipPath id="fold"><use href="#cuff"/></clipPath>
+ </defs>
+ <!--head-->
+ <!--beard-->
+ <path fill="var(--hair, #4A312C)" d="M74 92Q73 105 79 116Q81 104 85 91ZM190 92Q191 105 185 116Q183 104 179 91Z"/>
+ <!--glasses-->
+ <path fill="var(--hat, #25557C)" d="M63 70C64 52 59 33 58 17Q57 7 67 11L98 25Q127 12 163 22L192 9Q201 5 201 15L200 40C200 48 204 52 203 68Q135 49 63 70Z"/>
+ <path fill="var(--hatDark, #1E4466)" data-line="none" d="M68 23Q68 20 71 21L85 27Q76 33 71 41ZM192 20Q192 17 189 18L176 24Q185 29 191 37Z"/>
+ <path stroke="var(--hatDark, #1E4466)" stroke-width="1.8" stroke-linecap="round" d="M98 25Q78 34 74 57M163 22Q183 28 189 52M106 50Q110 33 124 23M155 47Q151 31 139 23"/>
+ <use href="#cuff" fill="var(--hat, #25557C)"/>
+ <use href="#cuff" fill="var(--hatLight, #A8BBCB)" fill-opacity=".42"/>
+ <path clip-path="url(#fold)" stroke="var(--hatDark, #1E4466)" stroke-width="2" stroke-opacity=".72" d="M68 58Q68 79 71 106M78 52Q78 74 81 100M89 47Q89 71 92 96M100 44Q100 69 103 93M111 42Q111 66 114 91M122 41Q122 65 125 90M133 40Q133 64 136 89M144 40Q144 64 147 89M155 41Q155 65 158 90M166 42Q166 66 169 92M177 44Q177 68 180 95M188 47Q188 71 191 99M199 52Q199 75 201 103"/>
+ <path fill="var(--hatDark, #1E4466)" data-line="thin" d="M165 64L183 67Q185 67.4 185 69.5L185 80Q185 82.5 182.5 82L165 79Q163 78.6 163 76.5L163 66Q163 63.6 165 64Z"/>
+ <path stroke="#fff" stroke-opacity=".9" stroke-width="2.5" stroke-linecap="round" d="M169 74L173 70M175 75L179 71"/>
+</svg>

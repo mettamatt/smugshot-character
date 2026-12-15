@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <!--head-->
+ <!--beard-->
+ <path fill="var(--hair, #4A312C)" d="M146 24C170 24 190 42 192 66C193 80 191 94 186 106C183 96 181 88 178 80C172 70 162 64 150 62Z"/>
+ <path fill="var(--hair, #4A312C)" d="M80 108C74 96 71 82 73 68C76 48 96 26 132 22C150 20 164 24 172 31C162 38 155 50 150 62C132 62 112 66 100 74C94 79 90 86 88 96C87 100 86 104 84 108Z"/>
+ <path stroke="var(--hairDark, #35221F)" stroke-opacity="0.8" stroke-width="1.8" stroke-linecap="round" d="M150 34C128 34 104 46 92 70M150 46C132 48 112 56 100 68M140 27C118 29 96 40 84 62M160 38C174 48 182 62 184 78M78 96C76 84 77 72 82 62"/>
+ <path stroke="var(--hairLight, #6E5A56)" stroke-opacity="0.85" stroke-width="1.8" stroke-linecap="round" d="M138 31C120 33 104 41 94 53M120 40C108 44 98 52 92 60"/>
+ <!--glasses-->
+</svg>

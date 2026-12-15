@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <clipPath id="area">
+ <path id="edge" d="M78 120Q81 132 89 139L88 135Q92 142 99 146L98 143Q103 148 108 149C114 145 121 144 127 147Q132 149 137 147C143 144 150 145 156 149Q161 148 166 143L165 146Q172 142 176 135L175 139Q183 132 186 120C187 126 188 131 190 136C192 142 193 150 193 160V262H71V160C71 150 72 142 74 136C76 131 77 126 78 120Z"/>
+ </clipPath>
+ <mask id="reach">
+ <use href="#edge" fill="#fff"/>
+ <path d="M186 120C187 126 188 131 190 136C192 142 193 150 193 160V262H71V160C71 150 72 142 74 136C76 131 77 126 78 120" stroke="#fff" stroke-width="5.2" stroke-linejoin="round"/>
+ </mask>
+ <g mask="url(#reach)" fill="var(--ink, #2A2140)" stroke="var(--ink, #2A2140)" stroke-width="11.6" stroke-linejoin="round">
+ <g transform="translate(132 110) scale(1.08 1.2) translate(-132 -110)">
+ <!--face-->
+ </g>
+ </g>
+ <g clip-path="url(#area)" fill="var(--beard, #4A312C)" stroke="var(--beard, #4A312C)" stroke-width="7" stroke-linejoin="round">
+ <g transform="translate(132 110) scale(1.08 1.2) translate(-132 -110)">
+ <!--face-->
+ </g>
+ </g>
+ <path stroke="var(--beardLine, #776561)" stroke-opacity="0.6" stroke-width="1.8" stroke-linecap="round" d="M88 146q2 12 10 20M98 151q1 7 6 12M176 146q-2 12-10 20M166 151q-1 7-6 12M127 150q-11-1-18 7M137 150q11-1 18 7M105 178c3 8 8 13 15 17M159 178c-3 8-8 13-15 17M123 180c1 7 3 12 6 16M141 180c-1 7-3 12-6 16"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <clipPath id="cheek"><!--face--></clipPath>
+ <clipPath id="area">
+  <path d="M79 110L80 121C81 135 82 136 89 130Q85 134 85 136Q87 135 88 134C83 141 85 146 92.5 138Q90 141 89.5 144Q91 143 92.5 141C88 150 91 155 96 146Q95 149 96 151Q97 150 98 148Q96 156 102 157C104 151 108 147.5 115 146C118 145.2 120 145 122 145.7C127 145.6 128 148 132 148C136 148 137 145.6 142 145.7C144 145 146 145.2 149 146C156 147.5 160 151 162 157Q168 156 166 148Q167 150 168 151Q169 149 168 146C173 155 176 150 171.5 141Q173 143 174.5 144Q174 141 171.5 138C179 146 181 141 176 134Q177 135 179 136Q179 134 175 130C182 136 183 135 184 121L185 110L208 168V234H56V168Z"/>
+ </clipPath>
+ <g clip-path="url(#area)" fill="var(--beardThin, #4A312C)">
+  <!--face-->
+ </g>
+ <path stroke="var(--beardLine, #776561)" stroke-opacity="0.6" stroke-width="1.6" stroke-linecap="round" d="M127 150q-11-1-18 7M137 150q11-1 18 7M104 162q2 5 6 8M160 162q-2 5-6 8M117 174l5 4M147 174l-5 4"/>
+ <g clip-path="url(#cheek)">
+  <path stroke="var(--beardThin, #4A312C)" stroke-width="1.05" stroke-linecap="round" d="M83 135Q84 131 86 130M88 144Q88 140 90 138M94 151Q93 148 94 146M99 155Q99 153 100 152"/>
+  <path stroke="var(--beardLine, #776561)" stroke-width=".92" stroke-opacity=".68" stroke-linecap="round" d="M82 141Q81 139 81.5 136M86 149Q84 146 84 144M92 156Q89 154 89 152"/>
+  <g transform="translate(264 0) scale(-1 1)">
+   <path stroke="var(--beardThin, #4A312C)" stroke-width="1.05" stroke-linecap="round" d="M83 135Q84 131 86 130M88 144Q88 140 90 138M94 151Q93 148 94 146M99 155Q99 153 100 152"/>
+   <path stroke="var(--beardLine, #776561)" stroke-width=".92" stroke-opacity=".68" stroke-linecap="round" d="M82 141Q81 139 81.5 136M86 149Q84 146 84 144M92 156Q89 154 89 152"/>
+  </g>
+ </g>
+</svg>

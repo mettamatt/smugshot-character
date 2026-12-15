@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <defs>
+ <path id="body" d="M106.5 160C107.3 170 108 180 108 187C108 194 105 197.5 98 199C84 202 67 208 56 218C44 229 36 246 34 264L33 280H231L230 264C228 246 220 229 208 218C197 208 180 202 166 199C159 197.5 156 194 156 187C156 180 155.3 170 154 160Z"/>
+ <clipPath id="skin">
+ <use href="#body"/>
+ </clipPath>
+ </defs>
+ <use href="#body" fill="var(--skin, #EDB98A)"/>
+ <path clip-path="url(#skin)" data-line="none" fill="var(--skinShade, #CE8F66)" d="M100 158H160V188C150 199.5 121 203 106 195Z"/>
+ <path stroke="var(--skinLine, #8E533A)" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round" d="M120 226C113 222 103 221 94 223M144 226C151 222 161 221 170 223M108.5 189C109.5 195 113 199 117 201M155.5 186C155 192 152 196.5 148 199"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <defs>
+  <radialGradient id="soft">
+   <stop offset="0" stop-color="#f0476a" stop-opacity=".42"/>
+   <stop offset=".45" stop-color="#f0476a" stop-opacity=".26"/>
+   <stop offset="1" stop-color="#f0476a" stop-opacity="0"/>
+  </radialGradient>
+ </defs>
+ <g fill="url(#soft)"><ellipse cx="96" cy="137" rx="15" ry="10"/><ellipse cx="168" cy="137" rx="15" ry="10"/></g>
+</svg>

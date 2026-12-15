@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" fill-rule="evenodd" viewBox="0 0 264 280">
+ <path fill="var(--skin, #EDB98A)" d="M81 105C75 94 61 94 61 107C61 116 66 118 66 126C66 134 72 139 81 134L89 128ZM183 105C189 94 203 94 203 107C203 116 198 118 198 126C198 134 192 139 183 134L175 128Z"/>
+ <path fill="var(--skinShade, #CE8F66)" data-line="none" d="M78 113C75 105 67 103 67 111Q67 116 72 119Q70 124 78 126ZM186 113C189 105 197 103 197 111Q197 116 192 119Q194 124 186 126Z"/>
+ <path stroke="var(--skinLine, #8E533A)" stroke-opacity=".7" stroke-width="1.8" stroke-linecap="round" d="M66.5 111C65 103 73 102 77 112M72 122Q70 117 76 116M197.5 111C199 103 191 102 187 112M192 122Q194 117 188 116"/>
+</svg>
