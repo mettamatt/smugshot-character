@@ -15,6 +15,9 @@ One HTML tag per character. Give it the stream you already have, and it shows wh
 - **Any page.** It's a custom element, so it works with React, Vue, Svelte or none, and under a strict Content Security Policy.
 - **Knows the streams.** Anthropic, OpenAI (Responses, Chat Completions, Realtime), the Vercel AI SDK and AG-UI, or plain text.
 
+To start from a working app instead, [smugshot-starter](https://github.com/mettamatt/smugshot-starter) is three agents and you in one
+thread, in plain TypeScript or React. It plays a recording with no key, and talks to Claude after a one-line change.
+
 [See them in a thread](https://getsmugshot.com) · [Documentation](https://getsmugshot.com/docs/) · [Make someone](https://getsmugshot.com/make/) · [npm](https://www.npmjs.com/package/smugshot-character)
 
 ## Try it
@@ -42,7 +45,7 @@ and starting from a photo are all in [the documentation](character/README.md), w
 
 ## This repository
 
-The complete source of each published version of `smugshot-character`, now 0.3.0, with the tests.
+The complete source of each published version of `smugshot-character`, now 0.3.1, with the tests.
 I work on it in a private repository, alongside the Smugshot website and API, and copy each release here.
 That's why it has `src/` and `api/` folders: the package shares that code with them, and keeps the same layout
 so nothing has to be rewritten on the way out. The website and API themselves aren't here.

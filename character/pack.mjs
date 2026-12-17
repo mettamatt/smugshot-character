@@ -11,7 +11,7 @@ import { copyFileSync, readdirSync, readFileSync, rmSync, writeFileSync } from '
  * The same version draws the same people. A seed may draw someone else after a minor version changes the
  * artwork, and a short code never does, so the version says which.
  */
-const VERSION = '0.3.0'
+const VERSION = '0.3.1'
 
 const out = 'dist-character'
 const run = (command, ...args) => execFileSync(command, args, { stdio: 'inherit' })

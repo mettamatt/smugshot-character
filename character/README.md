@@ -7,6 +7,9 @@ One HTML tag per character. Give it the stream you already have, and it shows wh
 - **Any page.** It's a custom element, so it works with React, Vue, Svelte or none, and under a strict Content Security Policy.
 - **Knows the streams.** Anthropic, OpenAI (Responses, Chat Completions, Realtime), the Vercel AI SDK and AG-UI, or plain text.
 
+To start from a working app instead, [smugshot-starter](https://github.com/mettamatt/smugshot-starter) is three agents and you in one
+thread, in plain TypeScript or React. It plays a recording with no key, and talks to Claude after a one-line change.
+
 ## Quickstart
 
 ### 1. Install
