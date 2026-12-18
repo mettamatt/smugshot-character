@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://api.getsmugshot.com/v1/rosa.svg?expression=smirk&amp;from=neutral&amp;loop&amp;frame=pop&amp;size=192" width="96" height="96" alt="Rosa, smirking">
   <img src="https://api.getsmugshot.com/v1/theo.svg?expression=thinking&amp;from=neutral&amp;loop&amp;frame=pop&amp;size=192" width="96" height="96" alt="Theo, thinking">
-  <img src="https://api.getsmugshot.com/v1/june.svg?expression=skeptical&amp;from=neutral&amp;loop&amp;frame=pop&amp;size=192" width="96" height="96" alt="June, skeptical">
+  <img src="https://api.getsmugshot.com/v1/june%20l.svg?expression=skeptical&amp;from=neutral&amp;loop&amp;frame=pop&amp;size=192" width="96" height="96" alt="June, skeptical">
   <img src="https://api.getsmugshot.com/v1/sam.svg?expression=happy&amp;from=neutral&amp;loop&amp;frame=pop&amp;size=192" width="96" height="96" alt="Sam, happy">
   <img src="https://api.getsmugshot.com/v1/ada.svg?expression=wink&amp;from=neutral&amp;loop&amp;frame=pop&amp;size=192" width="96" height="96" alt="Ada, winking">
 </p>
